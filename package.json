@@ -1,0 +1,23 @@
+{
+  "name": "interactive-rating-component-main",
+  "version": "1.0.0",
+  "description": "My implementation of the Frontend Mentor's Interactive Rating Component",
+  "main": "/src/index.ts",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [],
+  "author": "Francis Judge <fjudge7@gmail.com>",
+  "license": "ISC",
+  "packageManager": "pnpm@10.27.0",
+  "devDependencies": {
+    "@preact/preset-vite": "^2.10.3",
+    "lightningcss": "^1.31.1",
+    "preact": "^10.28.4",
+    "preact-iso": "^2.11.1",
+    "vite": "^7.3.1"
+  }
+}
